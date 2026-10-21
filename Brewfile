@@ -85,6 +85,7 @@ brew "ty"
 # DB
 brew "libpq"
 brew "goose"
+brew "redis"
 
 # GIS
 brew "gdal"
