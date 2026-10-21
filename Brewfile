@@ -54,7 +54,7 @@ brew "hexyl"
 brew "bat"
 
 # AI
-brew "whisper-cpp"
+brew "whisper.cpp"
 cask "claude-code@latest"
 cask "codex"
 brew "charmbracelet/tap/crush"
