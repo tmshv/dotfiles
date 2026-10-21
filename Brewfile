@@ -115,7 +115,10 @@ brew "geos"
 brew "opus"
 brew "cairo"
 
+tap "abue-ammar/tinycast"
+
 cask "macfuse"
+cask "tinycast"
 cask "ghostty"
 cask "iina"
 cask "marta"
